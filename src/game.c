@@ -282,6 +282,11 @@ void GameStart(void) {
             DrawPrompt("Find the key");
         }
 
+        int x = GetScreenWidth() / 2;
+        int y = GetScreenHeight() / 2;
+
+        DrawCircle(x, y, 4.0f, (Color){ 0, 0, 0, 180 });
+        DrawCircle(x, y, 2.0f, WHITE);
         EndDrawing();
     }
 
